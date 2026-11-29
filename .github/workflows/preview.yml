@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           repository: k4rim93/rattil-app
-          ref: bbff40ad454435f36a0bda7d6470c3b9fb67a7ed
+          ref: 855591bc3ce6e18162ebfd78cd37b6e34ce2f2e6
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
